@@ -1,0 +1,8 @@
+# Allowlist for ``stubtest`` which checks ``src/cerberus-stubs`` against the
+# installed Cerberus. It is used by the ``stubtest`` tox env.
+#
+# Every entry needs a comment why the difference is acceptable.
+# stubtest reports entries which are not needed anymore, so keep this list tidy.
+
+# Read-only class property at runtime, which ClassVar describes better.
+cerberus\.validator\.BareValidator\.types
